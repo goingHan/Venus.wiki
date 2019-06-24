@@ -1,2 +1,2 @@
 * 001
-  * 002
+  * [venus home](https://github.com/goingHan/Venus)
